@@ -1,6 +1,6 @@
 return {
   'nvim-telescope/telescope.nvim',
-  branch = '0.1.x',
+  version = '*',
   cmd = {
     "Telescope",
   },
@@ -18,13 +18,11 @@ return {
       end,
     },
     "nvim-telescope/telescope-frecency.nvim",
-    'stevearc/aerial.nvim',
   },
   config = function()
     local telescope = require('telescope')
     local actions = require('telescope.actions')
 
-    require("telescope").load_extension("aerial")
     require("telescope").load_extension "frecency"
 
     telescope.setup {
@@ -49,13 +47,6 @@ return {
           override_file_sorter = true,    -- override the file sorter
           case_mode = "smart_case",       -- or "ignore_case" or "respect_case"
         },
-        aerial = {
-          show_nesting = {
-            ["_"] = false, -- This key will be the default
-            json = true, -- You can set the option for specific filetypes
-            yaml = true,
-          },
-        },
       }
     }
 
@@ -66,6 +57,5 @@ return {
     vim.keymap.set("n", "<leader>fb", "<cmd>Telescope buffers<CR>", { silent = true, noremap = true })
     vim.keymap.set("n", "<leader>fd", "<cmd>Telescope diagnostics<CR>", { silent = true, noremap = true })
     vim.keymap.set("n", "<leader>fc", "<cmd>Telescope command_history<CR>", { silent = true, noremap = true })
-    vim.keymap.set("n", "<leader>fa", "<cmd>Telescope aerial<CR>", { silent = true, noremap = true })
   end
 }
