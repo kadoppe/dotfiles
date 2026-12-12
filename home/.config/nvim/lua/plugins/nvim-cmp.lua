@@ -15,12 +15,6 @@ return {
     local cmp = require 'cmp'
     local lspkind = require 'lspkind'
 
-    lspkind.init({
-      symbol_map = {
-        Codeium = "?"
-      },
-    })
-
     cmp.setup({
       window = {
         completion = cmp.config.window.bordered(),
@@ -39,7 +33,6 @@ return {
         ['<CR>'] = cmp.mapping.confirm({ select = true }),
       }),
       sources = cmp.config.sources({
-        { name = 'codeium' },
         { name = 'nvim_lsp' },
         { name = 'path' },
       }, {
