@@ -28,14 +28,6 @@ navigate_pane_down = "ctrl+j"
 navigate_pane_up = "ctrl+k"
 
 [[keys.command]]
-key = "prefix+ctrl+h"
-type = "popup"
-command = "hunk diff"
-description = "run hunk diff"
-width = "90%"
-height = "90%"
-
-[[keys.command]]
 key = "prefix+ctrl+g"
 type = "popup"
 command = "lazygit"
