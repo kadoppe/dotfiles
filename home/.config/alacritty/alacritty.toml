@@ -1,8 +1,4 @@
 
-general.import = [
-  "~/.config/alacritty/catppuccin-frappe.toml"
-]
-
 [font]
 size = 12
 

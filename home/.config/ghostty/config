@@ -1,4 +1,4 @@
-theme = "catppuccin-frappe.conf"
+theme = "Gruvbox Dark"
 
 font-size = 13
 font-family = "Iosevka Nerd Font"

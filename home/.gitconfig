@@ -70,7 +70,7 @@
 [delta]
   plus-style = "syntax #005CB1"
   minus-style = "syntax #914E00"
-  syntax-theme = Monokai Extended
+  syntax-theme = gruvbox-dark
   navigate = true
   side-by-side = true
 [interactive]
